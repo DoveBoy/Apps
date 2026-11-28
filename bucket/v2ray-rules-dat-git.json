@@ -1,14 +1,14 @@
 {
-    "version": "0.2026.11.26.6c5992d",
+    "version": "0.2026.11.28.50fd062",
     "description": "Data files from Loyalsoldier/v2ray-rules-dat, works for v2ray and Xray.",
     "homepage": "https://github.com/Loyalsoldier/v2ray-rules-dat",
     "license": {
         "identifier": "GPL-3.0-or-later",
         "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/raw/master/LICENSE"
     },
-    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/archive/6c5992d7c0b128d83ddcad6194905c2c63913868.zip",
-    "hash": "fb2663246430d3eaee07015fce86c9b69c4d7aeaba351b05a40a0c39fafdabfa",
-    "extract_dir": "v2ray-rules-dat-6c5992d7c0b128d83ddcad6194905c2c63913868",
+    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/archive/50fd06259c8543144976fc1699e9d2e60c1dda00.zip",
+    "hash": "f8f54a27890c04be04874e87a7fabf0a0f592f2d2c1a6e35244860eae88f50b7",
+    "extract_dir": "v2ray-rules-dat-50fd06259c8543144976fc1699e9d2e60c1dda00",
     "checkver": {
         "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/commits/release.atom",
         "regex": "(?s)>(\\d+)-(\\d+)-(\\d+)T.*?/(?<sha>(?<short>[0-9a-f]{7})[0-9a-f]{33})",
