@@ -36,9 +36,6 @@
             "32bit": {
                 "url": "https://github.com/navidrome/navidrome/releases/download/v$version/navidrome_$version_windows_386_installer.msi"
             }
-        },
-        "hash": {
-            "url": "$baseurl/navidrome_checksums.txt"
         }
     }
 }
