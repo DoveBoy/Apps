@@ -1,5 +1,5 @@
 {
-    "version": "202612031116",
+    "version": "202612040234",
     "description": "custom protocol network proxy",
     "homepage": "https://watfaq.gitbook.io/clashrs-user-manual/",
     "license": {
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Watfaq-legacy/clash-rs/releases/download/latest/clash-rs-x86_64-pc-windows-msvc.exe",
-            "hash": "d208e81b95df7ecbb7e9c770cc1d2938f5f33c353c58c278f144bd29bf239b79"
+            "url": "https://github.com/Watfaq-legacy/clash-rs/releases/download/v0.11.0/clash-rs-x86_64-pc-windows-msvc.exe",
+            "hash": "24144df459556d309599909e7b04c22351afa36a1dad25f0ba741b02c2013e97"
         },
         "32bit": {
-            "url": "https://github.com/Watfaq-legacy/clash-rs/releases/download/latest/clash-rs-i686-pc-windows-msvc.exe",
-            "hash": "a8cbf5f67e3a370b8a12b05f69ea9a5558c85ca99256d4f53e17fb4203e43edc"
+            "url": "https://github.com/Watfaq-legacy/clash-rs/releases/download/v0.11.0/clash-rs-i686-pc-windows-msvc.exe",
+            "hash": "9b21b5cfd02b8d2bae4192ded72c34fb268f50064800c3a55fa7c9e9b181534a"
         },
         "arm64": {
-            "url": "https://github.com/Watfaq-legacy/clash-rs/releases/download/latest/clash-rs-aarch64-pc-windows-msvc.exe",
-            "hash": "fbfdabf8e060e81f81a8da713c2ff492dc412940a7fa56d85d6dd45ae34b537f"
+            "url": "https://github.com/Watfaq-legacy/clash-rs/releases/download/v0.11.0/clash-rs-aarch64-pc-windows-msvc.exe",
+            "hash": "f1824a2270513ba0ec0dbc04f86946020c5ea3ac595912590b536db1b9c5a42e"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\\clash*.exe\" | Rename-Item -NewName 'clashrs.exe'",
