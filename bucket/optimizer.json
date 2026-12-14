@@ -1,13 +1,13 @@
 {
-    "version": "17.2",
+    "version": "17.4",
     "description": "Advanced configuration utility that helps you restore your privacy and increase your security.",
     "homepage": "https://github.com/hellzerg/optimizer",
     "license": {
         "identifier": "GPL-3.0 license",
         "url": "https://github.com/hellzerg/optimizer/blob/master/LICENSE"
     },
-    "url": "https://github.com/hellzerg/optimizer/releases/download/17.2/Optimizer-17.2.exe",
-    "hash": "83ebcbb82f719cc9b8ac66eccd33a0f56ca44a59275d9269b1500f52dbf0c924",
+    "url": "https://github.com/hellzerg/optimizer/releases/download/17.4/Optimizer.exe",
+    "hash": "7bfbac04b1cc8cce0ef3fc88fd87cffde9a0d2847009dc3aa3cd398697b56779",
     "pre_install": "Get-ChildItem \"$dir\\Optimizer*.exe\" | Rename-Item -NewName 'Optimizer.exe'",
     "shortcuts": [
         [
@@ -21,6 +21,6 @@
         "regex": "([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://github.com/hellzerg/optimizer/releases/download/$version/Optimizer-$version.exe"
+        "url": "https://github.com/hellzerg/optimizer/releases/download/$version/Optimizer.exe"
     }
 }
