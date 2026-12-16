@@ -1,5 +1,5 @@
 {
-    "version": "0.3.40",
+    "version": "0.4.3",
     "description": "SnipLite轻便截图工具-支持ocr-二维码识别",
     "homepage": "https://github.com/GxDongV/SnipLite",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GxDongV/SnipLite/releases/download/v0.3.40/SnipLite-0.3.40-win-x64-setup.exe",
-            "hash": "695b5887b4a2b0b09bb0f058b465de1a32d808801e75d19d3b9ee1d4a6089f6d"
+            "url": "https://github.com/GxDongV/SnipLite/releases/download/v0.4.3/SnipLite-0.4.3-win-x64-setup.exe",
+            "hash": "5a0c5714cf544fc6847f85fe8a59c077fe6d51627ea7d853ee251a796ff2d739"
         }
     },
     "innosetup": true,
