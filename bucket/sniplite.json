@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GxDongV/SnipLite/releases/download/v0.4.3/SnipLite-0.4.3-win-x64-setup.exe",
-            "hash": "5a0c5714cf544fc6847f85fe8a59c077fe6d51627ea7d853ee251a796ff2d739"
+            "url": "https://github.com/GxDongV/SnipLite/releases/download/v0.4.3/SnipLite-0.4.3-win-x64-setup-enhanced-offline.exe",
+            "hash": "bbe6a353c944103ca9f766a906f3bde1b1e1abb6e93abcf9ced4ad4e3ac9c41e"
         }
     },
     "innosetup": true,
@@ -43,7 +43,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/GxDongV/SnipLite/releases/download/v$version/SnipLite-$version-win-x64-setup.exe"
+                "url": "https://github.com/GxDongV/SnipLite/releases/download/v$version/SnipLite-$version-win-x64-setup-enhanced-offline.exe"
             }
         },
         "hash": {
