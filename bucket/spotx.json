@@ -1,5 +1,5 @@
 {
-    "version": "0.2026.12.15.1982eb1",
+    "version": "0.2026.12.16.91db5bb",
     "description": "SpotX patcher used for patching the desktop version of Spotify",
     "homepage": "https://github.com/SpotX-Official/SpotX",
     "license": {
@@ -7,7 +7,7 @@
         "url": "https://github.com/SpotX-Official/SpotX#MIT-1-ov-file"
     },
     "url": "https://github.com/SpotX-Official/SpotX/archive/main.zip",
-    "hash": "135d118563b6127f399c31f72fc4da0d208155fa9d1db9831e306ca318088b16",
+    "hash": "0e9dcd9e4fe4659bf5adb4591aa7b8385cdf76f32941fbd9b91edeb2f0f59b69",
     "extract_dir": "SpotX-main",
     "bin": [
         [
