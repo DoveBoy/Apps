@@ -1,5 +1,5 @@
 {
-    "version": "1.4.1",
+    "version": "1.4.2.",
     "description": "Open source free capture HTTP(S) traffic software ProxyPin, supporting full platform systems",
     "homepage": "https://github.com/wanghongenpin/proxypin",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wanghongenpin/proxypin/releases/download/v1.4.1/proxypin-windows-1.4.1.exe",
-            "hash": "219b15769938d79eeb6e1bc934ea5ac9e9e5d28f90a4fdeb28f7959c88a7bc28"
+            "url": "https://github.com/wanghongenpin/proxypin/releases/download/v1.4.2/proxypin-windows-1.4.2.exe",
+            "hash": "37e92a203716cb3f8af456440ad92175f6c35f9e50e5c8b5d732d4fcdb7483ce"
         }
     },
     "innosetup": true,
