@@ -1,5 +1,5 @@
 {
-    "version": "2.7.0",
+    "version": "2.7.4",
     "description": "Manga, Novel, and Video reader for Android",
     "homepage": "https://github.com/Kototoro-app/Kototoro",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.7.0/Kototoro-2.7.0-windows-x64-release.msi",
-            "hash": "a40c1bf640287b224abce0988e0d9cd30d47580dc91527404a694b0ccd618a74"
+            "url": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.7.4/Kototoro-2.7.4-windows-x64-release.msi",
+            "hash": "d40bb7932e33c736b76f866def4fe3e3f199bdc1c5c5748ef7e29d51d4562ed0"
         }
     },
     "extract_dir": "Kototoro-App",
