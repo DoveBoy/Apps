@@ -1,17 +1,17 @@
 {
-    "version": "0.103.3501.0",
+    "version": "0.103.3551.0",
     "description": "System utilities to maximize productivity.",
     "homepage": "https://github.com/microsoft/PowerToys",
     "license": "MIT",
     "depends": "dotnet-sdk",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3501/PowerToysSetup-0.103.3501.0-x64.exe#/setup.exe",
-            "hash": "6027217272e7c33f8a195070d7890cd51882dc194b7d79cddc714f96afea93ce"
+            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-x64.exe#/setup.exe",
+            "hash": "6ec94b191a316722beb02034fb001b7b6e1304cb77ddfceac946708e9336149e"
         },
         "arm64": {
-            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3501/PowerToysSetup-0.103.3501.0-arm64.exe#/setup.exe",
-            "hash": "7d262c12cbcae13d91c484052ec096c53fa11257874efeff82394647a50051a9"
+            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-arm64.exe#/setup.exe",
+            "hash": "445c98bfda4b3196cfc21942bc1c1cbc75a9b265b57df2b044f02e83fd9e155d"
         }
     },
     "installer": {
