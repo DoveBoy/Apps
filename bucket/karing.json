@@ -1,5 +1,5 @@
 {
-    "version": "1.2.29.3205",
+    "version": "1.2.29.3209",
     "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
     "homepage": "https://karing.app/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3205/karing_1.2.29.3205_windows_x64.exe",
-            "hash": "2eabdc336fb58632e85644c00f43e5a57a14fc26d1663fd94223bfb6a55b1181"
+            "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_windows_x64.exe",
+            "hash": "937b4cde11cc553d72308f5a0a6e413b78d5c0af96bafaeb6ea6c3617d5fb910"
         }
     },
     "innosetup": true,
