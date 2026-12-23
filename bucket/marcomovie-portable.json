@@ -16,13 +16,17 @@
         "script": [
             "# handle runtime cache",
             "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
-            "Mount-ExternalRuntimeData -Source \"$persist_dir\\appdata\" -Target \"$env:APPDATA\\com.example\"",
+            "Mount-ExternalRuntimeData -Source \"$persist_dir\\appdata\\MarcoMovie\" -Target \"$env:LOCALAPPDATA\\com.example\"",
+            "Mount-ExternalRuntimeData -Source \"$persist_dir\\appdata\\marco_movie\" -Target \"$env:LOCALAPPDATA\\MarcoMovie\"",
+            "Mount-ExternalRuntimeData -Source \"$persist_dir\\userdata\" -Target \"$env:APPDATA\\com.example\"",
             "Remove-Module -Name AppsUtils"
         ]
     },
     "uninstaller": {
         "script": [
             "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
+            "Dismount-ExternalRuntimeData -Target \"$env:LOCALAPPDATA\\com.example\"",
+            "Dismount-ExternalRuntimeData -Target \"$env:LOCALAPPDATA\\MarcoMovie\"",
             "Dismount-ExternalRuntimeData -Target \"$env:APPDATA\\com.example\"",
             "Remove-Module -Name AppsUtils"
         ]
