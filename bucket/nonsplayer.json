@@ -1,5 +1,5 @@
 {
-    "version": "1.13.0",
+    "version": "1.14.0",
     "description": "Multiple music streaming services & High performance. 跨平台、多音源的音乐播放器",
     "homepage": "https://github.com/Miaoyww/NonsPlayer",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Miaoyww/NonsPlayer/releases/download/v1.13.0/Nons_1.13.0_x64-setup.exe#/dl.7z",
-            "hash": "976d795d5b01a15a650dd4777623f8c828f63de4e539daabace784318e025aed",
+            "url": "https://github.com/Miaoyww/NonsPlayer/releases/download/v1.14.0/Nons_1.14.0_x64-setup.exe#/dl.7z",
+            "hash": "18881960bb367ce44ebe603299de90eb595cf20001a07730abaec3d494895c82",
             "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Force -Recurse"
         }
     },
