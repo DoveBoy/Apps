@@ -1,5 +1,5 @@
 {
-    "version": "0.103.3551.0",
+    "version": "0.104.3561.0",
     "description": "A set of utilities for power users to tune and streamline their Windows experience for greater productivity.",
     "homepage": "https://github.com/microsoft/PowerToys",
     "license": "MIT",
@@ -12,12 +12,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-x64.exe",
-            "hash": "fa51b2c2760458a2d699c0d80dd3d5024368986c26cdcb00981717f14ded8c60"
+            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.104.3561/PowerToysUserSetup-0.104.3561.0-x64.exe",
+            "hash": "feb36bfdab0c8b6d443557ac7e5bf8425940746756ddaabdcac9341bb86e6964"
         },
         "arm64": {
-            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-arm64.exe",
-            "hash": "976045de8646a46bb04c61320288c0a6b5097618fe8254f06d480321c822ce6a"
+            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.104.3561/PowerToysUserSetup-0.104.3561.0-arm64.exe",
+            "hash": "e2a10be4dd5d46afcbae7699d8ee4ee734fbe8f866729a7893d9112130d4271a"
         }
     },
     "installer": {
