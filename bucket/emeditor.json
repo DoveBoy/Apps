@@ -1,12 +1,12 @@
 {
-    "version": "26.5.1",
+    "version": "26.5.3",
     "description": "A fast, lightweight and extensible text editor for Windows. Useful for opening very large files.",
     "homepage": "https://www.emeditor.com/",
     "license": "Shareware",
     "architecture": {
         "64bit": {
-            "url": "https://download.emeditor.com/emed64_26.5.1_portable.zip",
-            "hash": "9f5063f6f5c98aabc147cb1ec093de0b9313e1b7201109c776137527cc1123a7"
+            "url": "https://download.emeditor.com/emed64_26.5.3_portable.zip",
+            "hash": "27869dd7dc6c3d0fc2e4d5accca86fed5419129fe1a600047da21a58602d177e"
         }
     },
     "pre_install": [
