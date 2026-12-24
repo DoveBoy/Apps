@@ -8,7 +8,7 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Starfallan/PiliNara/releases/download/2.2.2/PiliNara_windows_2.2.2+6344_x64_setup.exe",
+            "url": "https://github.com/Starfallan/PiliNara/releases/download/2.2.2/PiliNara_windows_2.2.2%2B6344_x64_setup.exe",
             "hash": "a7e6fb185573e250a0f373a0ea2151c7e264be86b2d4b4f9577700b119850c53"
         }
     },
@@ -44,7 +44,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Starfallan/PiliNara/releases/download/$matchTag/PiliNara_windows_$match1+$match2_x64_setup.exe"
+                "url": "https://github.com/Starfallan/PiliNara/releases/download/$matchTag/PiliNara_windows_$match1%2B$match2_x64_setup.exe"
             }
         }
     }
