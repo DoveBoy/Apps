@@ -1,5 +1,5 @@
 {
-    "version": "2.6.1",
+    "version": "2.6.2",
     "description": "GUI Shell for waifu2x-caffe, waifu2x-converter-cpp and waifu2x-ncnn-vulkan.",
     "homepage": "https://github.com/YukihoAA/waifu2x_snowshell",
     "license": "MIT",
@@ -14,8 +14,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/YukihoAA/waifu2x_snowshell/releases/download/v2.6.1/waifu2x-snowshell_v2.6.1.zip",
-            "hash": "1100d0757e5cd0cfad2fb1a3bbb024ee05a4a84aa6affb401b63de2385d87e31"
+            "url": "https://github.com/YukihoAA/waifu2x_snowshell/releases/download/v2.6.2/waifu2x-snowshell_v2.6.2.zip",
+            "hash": "9b5ffc5089a9946189648e40b40ff09ca218325dfcdad4f9909e4fb63349d315"
         }
     },
     "pre_install": [
