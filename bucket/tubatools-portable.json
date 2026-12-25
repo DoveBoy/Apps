@@ -1,5 +1,5 @@
 {
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "图吧工具箱 winUI3 版",
     "homepage": "https://tubawinui3.cn/",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/luolangaga/tubatools/releases/download/v2.0.0/TubaWinUi3_Portable_2.0.0_x64.zip",
-            "hash": "1e0d65959657056abcc678bffbcb646062a0cdd22ef618f3d96ce4fbc4c26bb7"
+            "url": "https://github.com/luolangaga/tubatools/releases/download/v2.0.1/TubaWinUi3_Portable_2.0.1_x64.zip",
+            "hash": "c842553b30b7ac4557b1c3421e0efe2932877d82a99f6d36e43db36f6c2273f4"
         },
         "arm64": {
-            "url": "https://github.com/luolangaga/tubatools/releases/download/v2.0.0/TubaWinUi3_Portable_2.0.0_arm64.zip",
-            "hash": "4a622100ff39c93905d1b0aee61b3419fa2b6f202c0968f37a7c873621154d98"
+            "url": "https://github.com/luolangaga/tubatools/releases/download/v2.0.1/TubaWinUi3_Portable_2.0.1_arm64.zip",
+            "hash": "a424036dc06c07563dbc90e465b8949bb92748a320d5bb010da61d7aa3018c9e"
         }
     },
     "innosetup": true,
