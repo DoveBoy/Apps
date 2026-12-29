@@ -1,0 +1,59 @@
+{
+    "version": "1.7.0",
+    "description": "猫窝 Meow TV｜跨端影视客户端：手机、电脑、电视、NAS 同源同进度，支持弹幕、直播与个人片库；内容源由用户自行导入；cross-platform (Web/PC/TV/NAS) IPTV & VOD player with danmaku, TVBox/CatVod/Fongmi sources",
+    "homepage": "https://upchr.github.io/meow/",
+    "license": {
+        "identifier": "GPL-3.0 license",
+        "url": "https://github.com/upchr/meow#GPL-3.0-1-ov-file"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/upchr/meow/releases/download/release-v1.7.0/MeowTV_04_win_setup_1.7.0.exe#/dl.7z",
+            "hash": "9201bb773b8c2bbb92b2b0fda3cb54ba47a550bf658a7e6034edc20463cf26b7",
+            "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Force -Recurse"
+        }
+    },
+    "installer": {
+        "script": [
+            "# handle runtime cache",
+            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
+            "Mount-ExternalRuntimeData -Source \"$persist_dir\\appdata\" -Target \"$env:LOCALAPPDATA\\com.meow.player\"",
+            "Mount-ExternalRuntimeData -Source \"$persist_dir\\appdata\\.zcode\" -Target \"$env:USERPROFILE\\.zcode\"",
+            "Mount-ExternalRuntimeData -Source \"$persist_dir\\userdata\" -Target \"$env:APPDATA\\com.meow.player\"",
+            "Remove-Module -Name AppsUtils"
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name apps) scripts/AppsUtils.psm1)",
+            "Dismount-ExternalRuntimeData -Target \"$env:LOCALAPPDATA\\com.meow.player\"",
+            "Dismount-ExternalRuntimeData -Target \"$env:USERPROFILE\\.zcode\"",
+            "Dismount-ExternalRuntimeData -Target \"$env:APPDATA\\com.meow.player\"",
+            "Remove-Module -Name AppsUtils"
+        ]
+    },
+    "bin": [
+        [
+            "meow-player.exe",
+            "Meow"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "meow-player.exe",
+            "猫窝"
+        ]
+    ],
+    "checkver": {
+        "github": "https://api.github.com/repos/upchr/meow/releases",
+        "jp": "$[0].tag_name",
+        "regex": "release-v([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/upchr/meow/releases/download/release-v$version/MeowTV_04_win_setup_$version.exe#/dl.7z"
+            }
+        }
+    }
+}
