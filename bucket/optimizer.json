@@ -1,13 +1,13 @@
 {
-    "version": "18.1",
+    "version": "18.3",
     "description": "Advanced configuration utility that helps you restore your privacy and increase your security.",
     "homepage": "https://github.com/hellzerg/optimizer",
     "license": {
         "identifier": "GPL-3.0 license",
         "url": "https://github.com/hellzerg/optimizer/blob/master/LICENSE"
     },
-    "url": "https://github.com/hellzerg/optimizer/releases/download/18.1/Optimizer.exe",
-    "hash": "710d0fef0c41c5cf0c44d444b43ce39b04c3c5061d6ba95283021ea7be3a9ddc",
+    "url": "https://github.com/hellzerg/optimizer/releases/download/18.3/Optimizer.exe",
+    "hash": "12b0ebcb03b003fac8ce1bddc08ad55ee61eaa8d97ab7603abfeb673e92e90b9",
     "pre_install": "Get-ChildItem \"$dir\\Optimizer*.exe\" | Rename-Item -NewName 'Optimizer.exe'",
     "shortcuts": [
         [
