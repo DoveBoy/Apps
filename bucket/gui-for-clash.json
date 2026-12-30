@@ -1,20 +1,20 @@
 {
-    "version": "1.30.0",
+    "version": "2.0.0-dev",
     "description": "A GUI program for Clash developed by vue3 + wails.",
     "homepage": "https://github.com/GUI-for-Cores/GUI.for.Clash",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.30.0/GUI.for.Clash-windows-amd64.zip",
-            "hash": "49ed0cd6f0adb1423fd9ff0179932274d54903302981c493b0f6aed1b9ec626f"
+            "url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v2.0.0-dev/GUI.for.Clash-windows-amd64.zip",
+            "hash": "7e91782fa13aea4b9c9c8c6baecf45c2516a8bf886951609fc0d84ea25daa372"
         },
         "32bit": {
-            "url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.30.0/GUI.for.Clash-windows-386.zip",
-            "hash": "34a8530a25d947cf1c0ac91f1b4fc18bf62b91e5265dc4b2e119353656443f51"
+            "url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v2.0.0-dev/GUI.for.Clash-windows-386.zip",
+            "hash": "3d99811551738276fb05ba9e28524ebf086af54d8a47c5907f46ec7aa514c474"
         },
         "arm64": {
-            "url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v1.30.0/GUI.for.Clash-windows-arm64.zip",
-            "hash": "1ab8667b094415c311d5061b0a7ca5be105ac1423e13aac4c1fa6307e46351dc"
+            "url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v2.0.0-dev/GUI.for.Clash-windows-arm64.zip",
+            "hash": "57687e4fa1bb5d86c42b53fdc8a1fe076a5b6fc468483477142c143a538bf2ae"
         }
     },
     "shortcuts": [
