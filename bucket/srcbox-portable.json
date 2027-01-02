@@ -1,5 +1,5 @@
 {
-    "version": "1.1.33",
+    "version": "1.1.34",
     "description": "源匣（SrcBox） 是一款专为 Windows 平台打造的高性能、现代化的 IPTV 播放器。 它基于强大的 libmpv 播放内核构建，结合 WPF 的现代化界面设计，为您带来流畅、稳定的直播观看体验。不仅支持 M3U 播放列表、EPG 电子节目单、回看等核心功能，还针对 IPTV 场景进行了深度优化（如 FCC 快速切台、UDP 组播优化），是您在 PC 上观看电视直播的理想选择。",
     "homepage": "https://srcbox.top/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CGG888/SrcBox/releases/download/v1.1.33/SrcBox-v1.1.33.zip",
-            "hash": "261f23438da9278c7ffe4091dd8efa5680567c4de9eca7228c839822c88463ab"
+            "url": "https://github.com/CGG888/SrcBox/releases/download/v1.1.34/SrcBox-v1.1.34.zip",
+            "hash": "f25a2b8da1b89b9f41ada9becdacfdee2a471c1ef2997a920f06f884cf53e072"
         }
     },
     "bin": "SrcBox.exe",
