@@ -1,5 +1,5 @@
 {
-    "version": "6.6.0-beta01",
+    "version": "6.7.0-alpha01",
     "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
     "homepage": "https://animeko.org/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-windows-x86_64.zip",
-            "hash": "sha1:b590bd9ae6b62388c5ccebd133aebbd0701f952c"
+            "url": "https://github.com/open-ani/animeko/releases/download/v6.7.0-alpha01/ani-6.7.0-alpha01-windows-x86_64.zip",
+            "hash": "sha1:2858c09837fdaa67440f7306fe7c7bc3674ac196"
         }
     },
     "extract_dir": "Ani",
