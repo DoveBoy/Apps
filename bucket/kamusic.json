@@ -1,5 +1,5 @@
 {
-    "version": "5.3.0",
+    "version": "5.3.1",
     "description": "最好用最轻量的第三方酷狗概念版音乐播放器",
     "homepage": "https://github.com/Linsxyx/KugouMusic.NET",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Linsxyx/KugouMusic.NET/releases/download/v5.3.0/KugouAvaloniaPlayer-win-x64.exe#/dl.7z",
-            "hash": "407cf68ae44ec65c30358882597de707657f76b862c2137ce7eb5d81f7bd4131",
+            "url": "https://github.com/Linsxyx/KugouMusic.NET/releases/download/v5.3.1/KugouAvaloniaPlayer-win-x64.exe#/dl.7z",
+            "hash": "8e8241d602344f72a4829557c7a8494d173a56ce5db2c28ec66922ced33f90f6",
             "pre_install": [
                 "Copy-Item \"$dir\\lib\\app\\*\" \"$dir\" -Recurse -Force -ErrorAction 'SilentlyContinue'",
                 "Remove-Item -LiteralPath \"$dir\\[Content_Types].xml\" -Force -ErrorAction 'SilentlyContinue'",
