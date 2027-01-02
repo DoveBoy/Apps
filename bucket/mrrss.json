@@ -1,5 +1,5 @@
 {
-    "version": "1.4.5",
+    "version": "1.4.8",
     "description": "A modern, cross-platform desktop RSS reader. 一个现代化、跨平台的 RSS 阅读器.",
     "homepage": "https://mrrss.ch3nyang.top/",
     "license": {
@@ -8,13 +8,13 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DevXDojo/MrRSS/releases/download/v1.4.5/MrRSS-1.4.5-windows-amd64-installer.exe#/dl.7z",
-            "hash": "e1c9cd0dc4731ac9ac5bc7896b2a359a3e2fde81790b8d2cae9f515b013db810",
+            "url": "https://github.com/DevXDojo/MrRSS/releases/download/v1.4.8/MrRSS-1.4.8-windows-amd64-installer.exe#/dl.7z",
+            "hash": "3f4b67fb88d87c99cb6c7e651a974597822588d6d95b5f0019d61baf67fe9c49",
             "pre_install": "Remove-Item \"$dir\\`$*\" -Force -Recurse"
         },
         "arm64": {
-            "url": "https://github.com/DevXDojo/MrRSS/releases/download/v1.4.5/MrRSS-1.4.5-windows-arm64-installer.exe#/dl.7z",
-            "hash": "6b5fa6ccd75fcdc20ca38115fc04112bfe528c7bcffbe42d346958ad91f7eb73",
+            "url": "https://github.com/DevXDojo/MrRSS/releases/download/v1.4.8/MrRSS-1.4.8-windows-arm64-installer.exe#/dl.7z",
+            "hash": "6fc7feb943248b0ce7c50fa674bdd1a96def4fe0b2ff60214e617ea3ec0ee328",
             "pre_install": "Remove-Item \"$dir\\`$*\" -Force -Recurse"
         }
     },
