@@ -1,5 +1,5 @@
 {
-    "version": "1.8.2",
+    "version": "1.8.5",
     "description": "一个美观易用的漫画客户端, 同时支持支持 Android / iOS / MacOS / Windows / Linux。",
     "homepage": "https://github.com/niuhuan/jasmine",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ComicSparks/jasmine/releases/download/v1.8.2/jasmine-v1.8.2-windows-x86_64.zip",
-            "hash": "77216abcef782a5b51bfe8ca24562cb5dad08cf24927ce1729f55c5aa1af3be4"
+            "url": "https://github.com/ComicSparks/jasmine/releases/download/v1.8.5/jasmine-v1.8.5-windows-x86_64.zip",
+            "hash": "e6732378d0eb123438c2e2350223789baf4ae036869fb5725658965753ed4fe8"
         }
     },
     "shortcuts": [
