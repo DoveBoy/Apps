@@ -1,5 +1,5 @@
 {
-    "version": "2.4.2",
+    "version": "2.5.0",
     "description": "🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool",
     "homepage": "https://ecopaste-website.vercel.app/",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ayangweb/EcoPaste/releases/download/v2.4.2/ecopaste-2.4.2-windows-x64-setup.exe#/dl.7z",
-            "hash": "bdacb51769c96d5f27cffd99ba1e0b185b0e1189f517b7cff54f8674e2a40c02"
+            "url": "https://github.com/ayangweb/EcoPaste/releases/download/v2.5.0/ecopaste-2.5.0-windows-x64-setup.exe#/dl.7z",
+            "hash": "a6c0433aaa80bd3ed4d893afbe33609c14dda8bc7ad8ea72d2572ff187c48da9"
         },
         "arm64": {
-            "url": "https://github.com/ayangweb/EcoPaste/releases/download/v2.4.2/ecopaste-2.4.2-windows-arm64-setup.exe#/dl.7z",
-            "hash": "b1a1a9c4500c11f7dbb261dfb0f72e2e8a0446493c960001d022531bae39830f"
+            "url": "https://github.com/ayangweb/EcoPaste/releases/download/v2.5.0/ecopaste-2.5.0-windows-arm64-setup.exe#/dl.7z",
+            "hash": "552a469e2aa3e0e60a6b9a91fb8433d4db7a884e94ef9bd1beecd53c10a78da0"
         }
     },
     "pre_install": "Remove-Item \"$dir\\Uninst*\" -Force -Recurse",
